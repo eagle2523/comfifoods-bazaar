@@ -1,5 +1,5 @@
-// v18 refresh: refresh program files without touching IndexedDB records.
-const CACHE='comfifoods-bazaar-v18-refresh-1';
+// v19 promo pricing refresh: refresh program files without touching IndexedDB records.
+const CACHE='comfifoods-bazaar-v19-promo-1';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon.svg','./Bazaar-App-Installation-Guide.pdf'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
